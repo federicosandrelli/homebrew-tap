@@ -1,6 +1,6 @@
 cask "differ" do
-  version "0.1.151"
-  sha256 "d28428009a47499433ca7e4a8e00ed0f90ffe67f438eb348b02e45564677adcd"
+  version "0.1.155"
+  sha256 "7327f91e5115881dd228d4f0b2e80cee4159f57c425ebc06b67adfa2fe5c8fc8"
 
   url "https://github.com/federicosandrelli/differ/releases/download/v#{version}/differ_#{version}_aarch64.dmg"
   name "differ"
